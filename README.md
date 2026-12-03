@@ -53,11 +53,11 @@ On the back of the enclosure, there are two pushbuttons: Button 1 is marked with
 ## Repository Structure
 
 ```text
-├── cad/        
-├── firmware/   
-├── hardware/   
-├── images/    
-└── manual/    (german only)
+├── cad/        # FreeCAD files as .3mf all ready to print
+├── firmware/   # Arduino code (C++) 
+├── hardware/   # Gerber files
+├── images/     # Build photos
+└── manual/     # Manual PDF (German only)
 ```
 
 ## Getting Started
